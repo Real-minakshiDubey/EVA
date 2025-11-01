@@ -42,3 +42,4 @@ EVA_Project/
 └── database/
     └── firebase_rules.json
 
+## “EVA: Turning your voice into your shield.”
